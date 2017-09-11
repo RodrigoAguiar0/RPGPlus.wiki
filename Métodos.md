@@ -1,7 +1,7 @@
 # Métodos para desenvolvimento do projeto
 
 ### Análise: _Sequencial Monitorado_
-Canvas(precisa de validação) &rarr; Questionário, US &rarr; Histórias do usuário(eliciação através de diversos modos) &rarr; Casos de Uso.
+Canvas(precisa de validação) &rarr; Questionário, Estudo de Contexto, US &rarr; Histórias do usuário(eliciação através de diversos modos) &rarr; Casos de Uso.
 
 ### Projeto(Modelagem): _Sequencial Monitorado_
 Diagrama de Módulos &rarr; Diagrama de Classe &rarr; Modelagem do BD(Conceitual, Lógico, Físico) &rarr; Layout de Telas.
