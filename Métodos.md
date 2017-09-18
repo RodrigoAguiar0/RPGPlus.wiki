@@ -15,4 +15,52 @@ O processo a ser seguido ao longo do projeto está detalhado e demonstrado atrav
 
 ![](http://ap.imagensbrasil.org/images/2017/09/11/RPGPlus.png)
 
-<http://ap.imagensbrasil.org/images/2017/09/11/RPGPlus.png>
+<http://ap.imagensbrasil.org/images/2017/09/11/RPGPlus.png>  
+  
+## Detalhamento do processo de desenvolvimento ##  
+
+1. Preencher Canvas  
+  
+2. Formular questionário  
+  
+3. Aplicar questionário  
+  
+4. Estudo de contexto  
+  
+5. Análise de resultados  
+  
+6. Revisar Canvas  
+  
+7. Gerar casos de uso  
+  
+8. Gerar Backlog  
+  
+9. Gerar diagrama de módulos  
+  
+10. Gerar diagrama de classes  
+  
+11. Modelar banco de dados  
+  
+12. Prototipar telas  
+  
+13. Validar protótipos  
+  
+14. Configurar infraestrutura de construção  
+  
+15. Realizar Sprint Planning  
+  
+16. Realizar Sprint  
+  
+17. Realizar Daily Meeting  
+  
+18. Realizar retrospectiva  
+  
+19. Criar casos de teste  
+  
+20. Construir testes unitários  
+  
+21. Aplicar testes unitários  
+  
+22. Aplicar testes estruturais  
+  
+23. Finalizar Build  
