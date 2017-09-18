@@ -41,21 +41,26 @@ O processo a ser seguido ao longo do projeto está detalhado e demonstrado atrav
   
 11. Modelar banco de dados  
   
-> < Julien >
-12. Prototipar telas  
+12. **Prototipar telas**
+* As telas serão prototificadas utilizando o ___Pencil___, uma ferramenta open-source popular para criação de mockups. Aqui são abstraídas as ideias da equipe de como o produto final aparentará, e através da ferramenta são construídos desenhos que representam as telas do sistema. Tem como objetivo criar um protótipo para validação do visual. 
 
-13. Validar protótipos  
+13. **Validar protótipos**  
+* As telas serão validadas através de ___Formulários do Google___, uma forma prática e fácil de divulgar uma pesquisa além de fornecer um feedback de fácil entendimento. Uma vez que as telas foram criadas é necessário sua validação com o público alvo da aplicação, para isso um formulário será criado e com base nas suas respostas as telas podem ou não sofrer refatoração. 
+
+14. **Configurar infraestrutura de construção**
+* Algumas funcionalidades do projeto necessitam de configuração prévia para seu correto funcionamento como o ___Gulp___, ___Package JSON___, ___Electron___, ___Npm___. Algumas ferramentas utilizadas fazem a build e integração de diferentes partes do projeto, para o seu correto funcionamento é necessário configurar um arquivo contendo suas dependências e ações. Assim a configuração e deploy do projeto é facilitado. 
   
-14. Configurar infraestrutura de construção  
+15. **Realizar Sprint Planning**
+* Para definir a importância do que será realizado ao longo da sprint será utilizado o ___PlanningPoker___, uma ferramenta que permite quantificar as tarefas. O planejamento da sprint é realizado através de um brainstorm da equipe decidindo quais as funções mais importantes para aquele ciclo, uma vez definidas as funções é necessário quantificar a dificuldade e importância de cada uma e para tal a ferramenta será utilizada.
   
-15. Realizar Sprint Planning  
+16. **Realizar Sprint**
+Para acompanhamento e realização das sprint será utilizada a ferramente ___Trello___, uma ferramenta web gratuita  que permite a criação e acompanhamento de tarefas para a equipe inteira.Com base no framework Scrum são definidos ciclos de iterações para evoluir ao longo do projeto e poder lidar com as mudanças mais facilmente a equipe decidiu que as sprints terão duração de 2 semanas, de forma a se adequar ao cronograma de todos e ainda assim conseguir desenvolver um produto ao final de cada iteração.
   
-16. Realizar Sprint  
+17. **Realizar Daily Meeting**
+* Para a realização do daily será utilizado o ___WhatsApp___, um aplicativo de mensagem que todo mundo conhece e usa. A equipe decidiu por não realizar a daily diariamente, principalmente por falta de tempo dos integrantes, então de maneira adaptada será realizada uma vez por semana através de mensagens de áudio e/ou conferências.
   
-17. Realizar Daily Meeting  
-  
-18. Realizar retrospectiva  
-> </ Julien >
+18. **Realizar retrospectiva**
+* A fim de aprender com as iterações e evoluir ao longo do projeto será utilizado o gráfico de Burndown, disponibilizado através de ___integração com o Trello___. O framework Scrum foca na evolução da equipe ao longo do projeto e para evoluir é necessário aprender, o gráfico é bem sucinto em relação as suas informações que demonstram o quanto foi feito naquela sprint e assim é possível aprender.
   
 19. Criar casos de teste  
   
