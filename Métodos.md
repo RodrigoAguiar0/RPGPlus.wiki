@@ -13,9 +13,9 @@ O processo a ser seguido ao longo do projeto está detalhado e demonstrado atrav
 ----
 ## Processo:
 
-![](http://ap.imagensbrasil.org/images/2017/09/11/RPGPlus.png)
-
-<http://ap.imagensbrasil.org/images/2017/09/11/RPGPlus.png>  
+[ ![](http://ap.imagensbrasil.org/images/2017/09/11/RPGPlus.png)
+ ](http://ap.imagensbrasil.org/images/2017/09/11/RPGPlus.png)
+>  Clique na imagem para aumentar
   
 ## Detalhamento do processo de desenvolvimento ##  
 
