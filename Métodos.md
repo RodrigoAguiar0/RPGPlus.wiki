@@ -41,8 +41,9 @@ O processo a ser seguido ao longo do projeto está detalhado e demonstrado atrav
   
 11. Modelar banco de dados  
   
+> < Julien >
 12. Prototipar telas  
-  
+
 13. Validar protótipos  
   
 14. Configurar infraestrutura de construção  
@@ -54,6 +55,7 @@ O processo a ser seguido ao longo do projeto está detalhado e demonstrado atrav
 17. Realizar Daily Meeting  
   
 18. Realizar retrospectiva  
+> </ Julien >
   
 19. Criar casos de teste  
   
