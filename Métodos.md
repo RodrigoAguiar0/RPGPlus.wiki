@@ -61,8 +61,8 @@ O processo a ser seguido ao longo do projeto está detalhado e demonstrado atrav
 14. **Realizar Sprint Planning**
 * Para definir a importância do que será realizado ao longo da sprint será utilizado o ___PlanningPoker___, uma ferramenta que permite quantificar as tarefas. O planejamento da sprint é realizado através de um brainstorm da equipe decidindo quais as funções mais importantes para aquele ciclo, uma vez definidas as funções é necessário quantificar a dificuldade e importância de cada uma e para tal a ferramenta será utilizada.
   
-15. **Realizar Sprint**
-Para acompanhamento e realização das sprint será utilizada a ferramente ___Trello___, uma ferramenta web gratuita  que permite a criação e acompanhamento de tarefas para a equipe inteira.Com base no framework Scrum são definidos ciclos de iterações para evoluir ao longo do projeto e poder lidar com as mudanças mais facilmente a equipe decidiu que as sprints terão duração de 2 semanas, de forma a se adequar ao cronograma de todos e ainda assim conseguir desenvolver um produto ao final de cada iteração.
+15. **Realizar Sprint**  
+* Para acompanhamento e realização das sprint será utilizada a ferramente ___Trello___, uma ferramenta web gratuita  que permite a criação e acompanhamento de tarefas para a equipe inteira.Com base no framework Scrum são definidos ciclos de iterações para evoluir ao longo do projeto e poder lidar com as mudanças mais facilmente a equipe decidiu que as sprints terão duração de 2 semanas, de forma a se adequar ao cronograma de todos e ainda assim conseguir desenvolver um produto ao final de cada iteração.
   
 16. **Realizar Daily Meeting**
 * Para a realização do daily será utilizado o ___WhatsApp___, um aplicativo de mensagem que todo mundo conhece e usa. A equipe decidiu por não realizar a daily diariamente, principalmente por falta de tempo dos integrantes, então de maneira adaptada será realizada uma vez por semana através de mensagens de áudio e/ou conferências.
