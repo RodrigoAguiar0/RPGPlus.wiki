@@ -13,8 +13,8 @@ O processo a ser seguido ao longo do projeto está detalhado e demonstrado atrav
 ----
 ## Processo:
 
-[ ![](../master/RPGPlus.png)
- ](../master/RPGPlus.png)
+[ ![](https://raw.githubusercontent.com/RodrigoAguiar0/RPGPlus/master/RPGPlus.png)
+ ](https://raw.githubusercontent.com/RodrigoAguiar0/RPGPlus/master/RPGPlus.png)
 >  Clique na imagem para aumentar
   
 ## Detalhamento do processo de desenvolvimento ##  
