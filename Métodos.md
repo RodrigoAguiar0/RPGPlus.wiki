@@ -75,3 +75,5 @@ A aplicação dos casos de testes estruturais será realizada principalmente com
 ````
 16. **Finalizar Build**  
 O responsável por essa tarefa é o scrum master e a validação é responsabilidade do product owner. O scrum master deve adquirir o código fonte com a última versão passada pelos testes através da ferramenta ___GitHub___ de controle de versão. Com isso, ele deve gerar o instalador do projeto através da ferramenta ___Electron___ e o product owner deve testar o correto funcionamento tanto do instalador quanto do software instalado. Caso o nível de conformidade do artefato atinja o esperado pelo product owner, a tarefa está finalizada.  
+
+![blob/master/RPGP-Cronograma.pdf](blob/master/RPGP-Cronograma.pdf)
